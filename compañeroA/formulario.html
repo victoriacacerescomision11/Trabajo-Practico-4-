@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+
+    <main class="contenedor">
+
+        <h1>Formulario de Registro</h1>
+
+        <form id="formulario" action="../Desarrollador B/resultado.html" method="GET">
+
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre"  >
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Ingrese su email">
+
+            <label for="edad">Edad</label>
+            <input type="number" id="edad" name="edad" placeholder="Ingrese su edad" >
+
+            <label for="pais">País</label>
+            <select id="pais" name="pais">
+                <option value="">Seleccione un país</option>
+                <option value="Argentina">Argentina</option>
+                <option value="bolivia">Bolivia</option>
+                <option value="Chile">Chile</option>
+                <option value="Brasil">Brasil</option>
+                <option value="Cuba">Cuba</option>
+                <option value="Ecuador">Ecuador</option>
+            </select>
+
+            <div class="checkbox">
+                <input type="checkbox" id="terminos" name="terminos" value="aceptado">
+                <label for="terminos"> Acepto los términos y condiciones</label>
+            </div>
+
+            <button type="submit">Enviar </button>
+
+        </form>
+
+    </main>
+
+    <script src="formulario.js"></script>
+
+</body>
+</html>
